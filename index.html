@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+
+    <title>Code Challenge</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Vehicle Details</h1>
+        <form id="vehicleForm">
+
+            <div class="dropdown">
+                <label for="year" class="dropdown-label">Year*</label>
+                <select id="year" name="year" class="dropdown-selector">
+                    <option value="">-Year-</option>
+                </select>
+            </div>
+            <div class="dropdown">
+                <label for="make" class="dropdown-label">Make*</label>
+                <select id="make" name="make" class="dropdown-selector">
+                    <option value="">-Make-</option>
+                </select>
+            </div>
+            <div class="dropdown">
+                <label for="model" class="dropdown-label">Model*</label>
+                <select id="model" name="model" class="dropdown-selector">
+                    <option value="">-Model-</option>
+                </select>
+            </div>
+
+            <div class="dropdown">
+                <label for="productType" class="dropdown-label">Product Type*</label>
+                <select id="productType" name="productType" class="dropdown-selector">
+                    <option value="">-Product Type-</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-button" id="submitBtn">Find Parts</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
