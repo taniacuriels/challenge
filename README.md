@@ -1,5 +1,47 @@
 # Challenge - Tania Curiel Salazar
 
+
+## Running the Project
+
+This project is a static frontend application. No install or build step is required.
+
+Make sure these files are in the same project folder:
+
+- `index.html`
+- `styles.css`
+- `app.js`
+- `challenge-data.csv`
+
+### Option 1: Run with Python
+
+If Python is installed, run this command from the project folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open this URL in your browser:
+
+```text
+http://localhost:8000
+```
+
+### Option 2: Run with npx serve
+
+If Node.js is installed, run this command from the project folder:
+
+```bash
+npx serve .
+```
+
+If `serve` is not already installed, `npx` may ask to install it. Type `y` and press Enter.
+
+Then open the local URL shown in the terminal, usually:
+
+```text
+http://localhost:3000
+```
+
 ## Overview
 
 The goal of this solution is to provide a simple and user-friendly way for customers to find the correct product collection by selecting:
